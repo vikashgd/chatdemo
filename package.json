@@ -1,0 +1,8 @@
+{
+  "name": "chatbot-demo",
+  "version": "1.0.0",
+  "description": "QueryFlow Chatbot Demo Page",
+  "scripts": {
+    "start": "npx serve . -l $PORT"
+  }
+}
